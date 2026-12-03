@@ -64,20 +64,20 @@
         <annotation-detector.version>3.0.5</annotation-detector.version>
         <ognl.version>3.4.17</ognl.version>
 
-        <junit.jupiter.version>5.14.4</junit.jupiter.version>
-        <junit.platform.version>1.14.4</junit.platform.version>
+        <junit.jupiter.version>5.14.5</junit.jupiter.version>
+        <junit.platform.version>1.14.5</junit.platform.version>
         <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
 
         <!-- Plugin versions -->
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
         <maven-site-plugin.version>3.22.0</maven-site-plugin.version>
-        <versions-maven-plugin.version>2.23.0</versions-maven-plugin.version>
+        <versions-maven-plugin.version>2.25.3</versions-maven-plugin.version>
         <serviceloader-maven-plugin.version>1.4.0</serviceloader-maven-plugin.version>
         <maven-project-info-reports-plugin.version>3.9.0</maven-project-info-reports-plugin.version>
         <maven-javadoc-plugin.version>3.12.0</maven-javadoc-plugin.version>
         <maven-pmd-plugin.version>3.28.0</maven-pmd-plugin.version>
         <spotbugs-maven-plugin.version>4.10.5.0</spotbugs-maven-plugin.version>
-        <taglist-maven-plugin.version>3.2.3</taglist-maven-plugin.version>
+        <taglist-maven-plugin.version>3.3.1</taglist-maven-plugin.version>
     </properties>
 
     <dependencyManagement>
